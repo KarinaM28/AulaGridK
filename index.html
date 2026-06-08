@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<heaeta d>
+    <mcharset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- GRID = COLUNAS 
+    CLASSES: é oq define quantas colunas aquele elemento vai ocupar na tela, 
+    que somado a quantidade de colunas nunca pode ultrapassar 12. 
+    com seus determinados tipos de tamanho:
+    -Extra small (xs)
+    -Small (sm)
+    -Medium (md)
+    -Large (lg)-->
+    <h1> Como usar o Grid do Bootstrap</h1>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+                <!-- col-12 é o tamanho menor padrao 
+                col-md-6 o tamanho medio 
+                col-lg-3 o tamanho maior-->
+                <div class="conteudo">
+                    <img src="data:image/jpeg;base64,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" alt="">
+                    <br> É isso ai
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="conteudo">
+                    Talvez seja isso aí
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="conteudo">
+                    É um pouco disso aí
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="conteudo">
+                    Não é isso aí
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    
+</body>
+</html>
